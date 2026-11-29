@@ -1,2 +1,2 @@
 {"_meta":{"author":"mioLanguage","dl":"https://github.com/mioLanguage/windowAPI-for-mio/releases/download/{version}/winapi.{version}.miopkg"}}
-{"name":"winapi","vers":"71.0.26-preview","deps":{},"cksum":"772221EB6D3C8CCCBFCB437879E8E5356778E9495CC46519E32E27F4BECB18A2","features":{},"yanked":false,"mio_version":">=3.7.39"}
+{"name":"winapi","vers":"71.0.26-preview","deps":{},"cksum":"772221EB6D3C8CCCBFCB437879E8E5356778E9495CC46519E32E27F4BECB18A2","subp":{},"yanked":false,"mio_version":">=3.7.39"}
